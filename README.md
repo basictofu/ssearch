@@ -38,5 +38,5 @@ brew install basictofu/tap/ssearch
 Cargo
 
 ```sh
-cargo install ssearch
+cargo install ssearch-cli
 ```
