@@ -1,7 +1,14 @@
 [package]
 name = "ssearch"
+description = "Semantic search in the terminal"
+homepage = "https://github.com/basictofu/ssearch"
+repository = "https://github.com/basictofu/ssearch"
 version = "0.1.0"
 edition = "2024"
+license-file = "LICENSE"
+readme = "README.md"
+keywords = ["search","nlp"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 anyhow = "1.0.102"
