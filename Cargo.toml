@@ -1,5 +1,5 @@
 [package]
-name = "semantic-search-cli"
+name = "ssearch-cli"
 description = "Semantic search in the terminal"
 homepage = "https://github.com/basictofu/ssearch"
 repository = "https://github.com/basictofu/ssearch"
